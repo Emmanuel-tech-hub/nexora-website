@@ -1,0 +1,24 @@
+# NEXORA
+
+> NEXORA is an AI automation and business systems studio founded by Emmanuel Nyong (Abidjan, Côte d'Ivoire; works remotely worldwide in English and French). Tagline: Smarter Systems. Better Business. NEXORA helps businesses capture leads, automate operations and deliver better customer experiences through AI-powered solutions.
+
+## Services
+- Lead capture & qualification: forms and flows that validate, score (hot/warm/cold) and store every lead in a CRM
+- Automated lead follow-up by email or WhatsApp
+- WhatsApp customer support agents with human handover
+- AI chat assistants for websites
+- AI voice agents that answer calls 24/7 and book appointments (Retell AI certified)
+- Business workflow automation with n8n, Make and Zapier
+- CRM & business process automation (Google Sheets, Airtable, HubSpot)
+- Website & API integrations (APIs, webhooks)
+
+## Work
+- Real estate lead capture & qualification (n8n demo build, 100-point transparent scoring, Google Sheets CRM)
+- Voice agent, qualify & book (open source): https://github.com/Emmanuel-tech-hub/ai-voice-agent-lead-booking
+- Lead capture & AI follow-up n8n workflow (open source): https://github.com/Emmanuel-tech-hub/AI-Lead-Capture-Qualification-System
+- AI search audit template (open source): https://github.com/Emmanuel-tech-hub/geo-ai-search-audit-template
+- SPARK (AI social media employee) and Jarvis (AI voice assistant): Emmanuel's own products
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/emmanuel-nyong-24399638b
+- GitHub: https://github.com/Emmanuel-tech-hub

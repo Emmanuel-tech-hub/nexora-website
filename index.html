@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXORA · AI automation & business systems by Emmanuel Nyong</title>
+  <meta name="description" content="NEXORA builds AI and automation systems that capture every lead, qualify it, reply in seconds and follow up automatically: lead capture, WhatsApp and voice agents, CRM and workflow automation. English & French.">
+  <link rel="canonical" href="https://nexora-ai.onrender.com/">
+  <meta name="theme-color" content="#050F15">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NEXORA">
+  <meta property="og:title" content="NEXORA · Smarter Systems. Better Business.">
+  <meta property="og:description" content="AI automation and business systems that turn more enquiries into customers.">
+  <meta property="og:url" content="https://nexora-ai.onrender.com/">
+  <meta property="og:image" content="https://nexora-ai.onrender.com/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="brand/favicon-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://nexora-ai.onrender.com/#org",
+        "name": "NEXORA",
+        "slogan": "Smarter Systems. Better Business.",
+        "description": "NEXORA helps businesses capture leads, automate operations and deliver better customer experiences through AI-powered solutions.",
+        "url": "https://nexora-ai.onrender.com/",
+        "logo": "https://nexora-ai.onrender.com/brand/nexora-symbol-light-512.png",
+        "founder": { "@id": "https://nexora-ai.onrender.com/#emmanuel" },
+        "areaServed": "Worldwide",
+        "availableLanguage": ["English", "French"],
+        "address": { "@type": "PostalAddress", "addressLocality": "Abidjan", "addressCountry": "CI" },
+        "knowsAbout": ["AI automation", "Lead capture and qualification", "AI voice agents", "WhatsApp customer support automation", "CRM automation", "n8n", "Make", "Zapier"]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://nexora-ai.onrender.com/#emmanuel",
+        "name": "Emmanuel Nyong",
+        "jobTitle": "AI Automation & Business Systems Specialist",
+        "worksFor": { "@id": "https://nexora-ai.onrender.com/#org" },
+        "knowsLanguage": ["en", "fr"],
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Voice AI Certification",
+          "recognizedBy": [{ "@type": "Organization", "name": "AI Workshop" }, { "@type": "Organization", "name": "Retell AI" }],
+          "dateCreated": "2026-07-13"
+        },
+        "sameAs": ["https://www.linkedin.com/in/emmanuel-nyong-24399638b", "https://github.com/Emmanuel-tech-hub"]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="nx" viewBox="0 0 64 64">
+      <path d="M4 20V4h16" fill="none" stroke="#1FE5C6" stroke-width="5" stroke-linecap="square"/>
+      <path d="M60 44v16H44" fill="none" stroke="#1FE5C6" stroke-width="5" stroke-linecap="square"/>
+      <rect x="14" y="14" width="10" height="36" fill="#EAF4F4"/>
+      <polygon points="14,14 24,14 50,50 40,50" fill="#1FE5C6"/>
+      <rect x="40" y="14" width="10" height="36" fill="#0E9C9A"/>
+    </symbol>
+    <symbol id="i-funnel" viewBox="0 0 24 24"><path d="M3 4h18l-7 8v6l-4 2v-8L3 4z"/></symbol>
+    <symbol id="i-reply" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5z"/><path d="M8 10h8M8 13h5"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6l-3.9.9z"/><path d="M9 8.5c0 3.5 2.6 6.4 6.3 6.6l1-1.6-2-1-.9.9a4.3 4.3 0 0 1-2.4-2.4l.9-.9-1-2-1.9 1z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="3"/><path d="M8 21l3-4"/><circle cx="8.5" cy="10.5" r=".6"/><circle cx="12" cy="10.5" r=".6"/><circle cx="15.5" cy="10.5" r=".6"/></symbol>
+    <symbol id="i-voice" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><rect x="15" y="3" width="6" height="6" rx="1.5"/><path d="M9 6h6M18 9v6"/></symbol>
+    <symbol id="i-crm" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0V8zM12 17v4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></symbol>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="logo" href="#top" aria-label="NEXORA, back to top">
+      <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#nx"/></svg>
+      <span class="logo__text"><b>NEXORA</b><small>AI · Automation · Business systems</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#work" data-i18n="nav.work">Our work</a>
+      <a href="#process" data-i18n="nav.process">How it works</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="top__right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+      <a class="btn btn--sm" href="#contact" data-i18n="cta.talk">Let's talk</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__grid-bg" aria-hidden="true"></div>
+    <div class="wrap hero__in">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">AI automation & business systems · English & French</span></p>
+        <h1 data-i18n="hero.title">Turn more enquiries into <span class="hl">customers</span> with AI &amp; automation.</h1>
+        <p class="hero__lead" data-i18n="hero.lead">NEXORA builds the systems behind fast, reliable customer service: every lead captured and qualified, replies sent in seconds, and follow-up that runs on its own, so your team spends its time closing, not chasing.</p>
+        <div class="hero__ctas">
+          <a class="btn" href="#services"><span data-i18n="cta.services">Explore my services</span> <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#contact" data-i18n="cta.project">Let's discuss your project</a>
+        </div>
+        <ul class="hero__proof">
+          <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="hero.p1">Certified in Voice AI (Retell AI)</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="hero.p2">Built with n8n, Make &amp; Zapier</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="hero.p3">Remote, worldwide</span></li>
+        </ul>
+      </div>
+
+      <div class="engine" aria-label="Example: how one new enquiry is handled">
+        <div class="engine__head">
+          <span class="engine__label" data-i18n="eng.label">One new enquiry</span>
+          <span class="tag" data-i18n="eng.tag">Example</span>
+        </div>
+        <div class="toggle" role="tablist">
+          <button type="button" role="tab" aria-selected="false" data-state="before" data-i18n="eng.before">Before</button>
+          <button type="button" role="tab" aria-selected="true" data-state="after" data-i18n="eng.after">With NEXORA</button>
+        </div>
+        <div class="engine__grid">
+          <div class="metric"><span class="metric__k" data-i18n="eng.k1">First reply</span><b class="metric__v" data-before="Next morning" data-after="In seconds" data-fr-before="Le lendemain" data-fr-after="En quelques secondes">In seconds</b></div>
+          <div class="metric"><span class="metric__k" data-i18n="eng.k2">Lead sorted</span><b class="metric__v" data-before="By hand" data-after="Hot · Warm · Cold" data-fr-before="À la main" data-fr-after="Chaud · Tiède · Froid">Hot · Warm · Cold</b></div>
+          <div class="metric"><span class="metric__k" data-i18n="eng.k3">Saved to CRM</span><b class="metric__v" data-before="Sometimes" data-after="Every time" data-fr-before="Parfois" data-fr-after="À chaque fois">Every time</b></div>
+          <div class="metric"><span class="metric__k" data-i18n="eng.k4">Follow-up</span><b class="metric__v" data-before="If someone remembers" data-after="Automatic" data-fr-before="Si quelqu'un y pense" data-fr-after="Automatique">Automatic</b></div>
+        </div>
+        <ol class="flow" aria-label="Steps">
+          <li><span class="flow__t">00:00</span><span data-i18n="eng.s1">Enquiry arrives from your website</span></li>
+          <li><span class="flow__t">00:02</span><span data-i18n="eng.s2">Details checked and saved to your CRM</span></li>
+          <li><span class="flow__t">00:04</span><span data-i18n="eng.s3">Scored HOT: budget ready, wants to move soon</span></li>
+          <li><span class="flow__t">00:06</span><span data-i18n="eng.s4">Customer gets an instant, personal reply</span></li>
+          <li><span class="flow__t">00:08</span><span data-i18n="eng.s5">Your sales team is alerted with a summary</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="section problem">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker" data-i18n="problem.k">The real problem</p>
+        <h2 data-i18n="problem.title">Most businesses don't have a traffic problem. They have a <span class="hl">follow-up</span> problem.</h2>
+      </div>
+      <div class="problem__grid">
+        <article class="pcard reveal"><span class="pcard__n">01</span><h3 data-i18n="problem.1">Enquiries wait in an inbox</h3><p data-i18n="problem.1d">A form arrives at night or on the weekend. By the time someone replies, the customer has moved on.</p></article>
+        <article class="pcard reveal"><span class="pcard__n">02</span><h3 data-i18n="problem.2">Calls go to voicemail</h3><p data-i18n="problem.2d">The phone rings while the team is busy. Most callers don't leave a message. They call the next business.</p></article>
+        <article class="pcard reveal"><span class="pcard__n">03</span><h3 data-i18n="problem.3">Follow-up depends on memory</h3><p data-i18n="problem.3d">"I'll call them back tomorrow" becomes next week. The customer buys from whoever answered first.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="head head--split">
+        <div>
+          <p class="kicker" data-i18n="services.k">Services</p>
+          <h2 data-i18n="services.title">Systems that answer first, and never forget to follow up.</h2>
+        </div>
+        <p class="head__aside" data-i18n="services.aside">Every service is built around one outcome: more of your enquiries become paying customers, with less manual work for your team.</p>
+      </div>
+
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <div class="svc__ic"><svg><use href="#i-funnel"/></svg></div>
+          <h3 data-i18n="sv1.t">Lead capture &amp; qualification</h3>
+          <dl>
+            <dt data-i18n="lbl.problem">The problem</dt><dd data-i18n="sv1.p">Leads arrive from forms, ads and pages, and nobody knows which ones are serious.</dd>
+            <dt data-i18n="lbl.build">What I build</dt><dd data-i18n="sv1.b">Forms and flows that check each lead, score it hot, warm or cold, and save it to your CRM.</dd>
+            <dt data-i18n="lbl.result">For your business</dt><dd data-i18n="sv1.r">Your team calls the best leads first, and none get lost.</dd>
+          </dl>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__ic"><svg><use href="#i-reply"/></svg></div>
+          <h3 data-i18n="sv2.t">Automated lead follow-up</h3>
+          <dl>
+            <dt data-i18n="lbl.problem">The problem</dt><dd data-i18n="sv2.p">Replies are slow and follow-up stops after one message.</dd>
+            <dt data-i18n="lbl.build">What I build</dt><dd data-i18n="sv2.b">Instant personal replies and timed follow-up by email or WhatsApp, stopped as soon as the lead responds.</dd>
+            <dt data-i18n="lbl.result">For your business</dt><dd data-i18n="sv2.r">You reply first, every time, even outside office hours.</dd>
+          </dl>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__ic"><svg><use href="#i-whatsapp"/></svg></div>
+          <h3 data-i18n="sv3.t">WhatsApp customer support agents</h3>
+          <dl>
+            <dt data-i18n="lbl.problem">The problem</dt><dd data-i18n="sv3.p">Customers message on WhatsApp and wait hours for simple answers.</dd>
+            <dt data-i18n="lbl.build">What I build</dt><dd data-i18n="sv3.b">An assistant that answers common questions from your own information and hands over to a person when needed.</dd>
+            <dt data-i18n="lbl.result">For your business</dt><dd data-i18n="sv3.r">Faster answers, fewer repeat questions for your staff.</dd>
+          </dl>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__ic"><svg><use href="#i-chat"/></svg></div>
+          <h3 data-i18n="sv4.t">AI chat assistants</h3>
+          <dl>
+            <dt data-i18n="lbl.problem">The problem</dt><dd data-i18n="sv4.p">Website visitors leave with questions nobody answered.</dd>
+            <dt data-i18n="lbl.build">What I build</dt><dd data-i18n="sv4.b">A chat assistant trained on your services, prices and policies that collects contact details.</dd>
+            <dt data-i18n="lbl.result">For your business</dt><dd data-i18n="sv4.r">More visitors turn into enquiries, day and night.</dd>
+          </dl>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__ic"><svg><use href="#i-voice"/></svg></div>
+          <h3 data-i18n="sv5.t">AI voice agents</h3>
+          <dl>
+            <dt data-i18n="lbl.problem">The problem</dt><dd data-i18n="sv5.p">Missed calls are missed customers.</dd>
+            <dt data-i18n="lbl.build">What I build</dt><dd data-i18n="sv5.b">Voice agents that answer calls 24/7, ask the right questions and book appointments into your calendar.</dd>
+            <dt data-i18n="lbl.result">For your business</dt><dd data-i18n="sv5.r">Every call answered, and qualified callers booked automatically.</dd>
+          </dl>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__ic"><svg><use href="#i-flow"/></svg></div>
+          <h3 data-i18n="sv6.t">Business workflow automation</h3>
+          <dl>
+            <dt data-i18n="lbl.problem">The problem</dt><dd data-i18n="sv6.p">Your team copies data between tools and repeats the same tasks every day.</dd>
+            <dt data-i18n="lbl.build">What I build</dt><dd data-i18n="sv6.b">n8n, Make or Zapier workflows that move data, send alerts and create documents for you.</dd>
+            <dt data-i18n="lbl.result">For your business</dt><dd data-i18n="sv6.r">Hours saved each week and fewer copy-paste mistakes.</dd>
+          </dl>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__ic"><svg><use href="#i-crm"/></svg></div>
+          <h3 data-i18n="sv7.t">CRM &amp; business process automation</h3>
+          <dl>
+            <dt data-i18n="lbl.problem">The problem</dt><dd data-i18n="sv7.p">Customer information is spread across inboxes, sheets and phones.</dd>
+            <dt data-i18n="lbl.build">What I build</dt><dd data-i18n="sv7.b">A clean CRM (Google Sheets, Airtable or HubSpot) that fills itself, with stages, reminders and duplicate checks.</dd>
+            <dt data-i18n="lbl.result">For your business</dt><dd data-i18n="sv7.r">One clear view of every customer and what to do next.</dd>
+          </dl>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__ic"><svg><use href="#i-plug"/></svg></div>
+          <h3 data-i18n="sv8.t">Website &amp; API integrations</h3>
+          <dl>
+            <dt data-i18n="lbl.problem">The problem</dt><dd data-i18n="sv8.p">Your website, payment, booking and messaging tools don't talk to each other.</dd>
+            <dt data-i18n="lbl.build">What I build</dt><dd data-i18n="sv8.b">Connections through APIs and webhooks so data flows on its own, with errors logged and reported.</dd>
+            <dt data-i18n="lbl.result">For your business</dt><dd data-i18n="sv8.r">Tools that work as one system instead of separate islands.</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="section results">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker" data-i18n="results.k">Results</p>
+        <h2 data-i18n="results.title">What these systems have done.</h2>
+      </div>
+      <div class="res-grid">
+        <div class="res reveal"><b>+61%</b><span data-i18n="res.1">sales</span><p data-i18n="res.1d">Real estate lead qualification &amp; follow-up agent · 100% lead capture accuracy · 50% less manual validation</p></div>
+        <div class="res reveal"><b>8x</b><span data-i18n="res.2">faster response</span><p data-i18n="res.2d">Insurance 24/7 voice agent · 99.9% lead accuracy</p></div>
+        <div class="res reveal"><b>KYC/AML</b><span data-i18n="res.3">automated</span><p data-i18n="res.3d">Mobile money compliance checks and real-time ledger sync in n8n and Make</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="head head--split">
+        <div>
+          <p class="kicker" data-i18n="work.k">Our work</p>
+          <h2 data-i18n="work.title">Systems I have built.</h2>
+        </div>
+        <p class="head__aside" data-i18n="work.aside">Each project is labelled honestly: demo, open source or my own product. Open-source projects can be inspected on GitHub.</p>
+      </div>
+
+      <!-- featured: real estate -->
+      <article class="feature reveal">
+        <div class="feature__copy">
+          <div class="chips"><span class="chip chip--demo" data-i18n="lbl.demo">Demo build</span><span class="chip">n8n</span><span class="chip">Google Sheets</span><span class="chip">SMTP</span></div>
+          <h3 data-i18n="w1.t">Real estate lead capture &amp; qualification</h3>
+          <p data-i18n="w1.d">A complete enquiry system for a property agency. A buyer or renter fills in a short form; the workflow checks the details, gives the lead a clear 100-point score, saves it to a Google Sheets CRM, spots repeat enquiries, replies to the customer and alerts the right salesperson with a summary. Errors are logged and emailed, so no lead is lost silently.</p>
+          <ul class="ticks">
+            <li data-i18n="w1.l1">Transparent scoring: timeline, budget, requirements, details, contact</li>
+            <li data-i18n="w1.l2">HOT, WARM and COLD leads each get their own next step</li>
+            <li data-i18n="w1.l3">Duplicate detection that never overwrites the sales team's notes</li>
+          </ul>
+        </div>
+        <div class="feature__vis">
+          <div class="pipe" aria-label="Workflow diagram">
+            <span class="pipe__n">Form</span><i></i><span class="pipe__n">Validate</span><i></i><span class="pipe__n pipe__n--hl">Score 0–100</span><i></i><span class="pipe__n">CRM</span><i></i><span class="pipe__n">Reply + alert</span>
+          </div>
+          <div class="shots">
+            <figure><img src="assets/work/re-form-mobile-top.webp" alt="Mobile enquiry form, top of the page" width="420" height="879" loading="lazy"></figure>
+            <figure><img src="assets/work/re-form-mobile-filled.webp" alt="Enquiry form filled in with a test lead" width="230" height="879" loading="lazy" class="crop"></figure>
+            <figure><img src="assets/work/re-form-mobile-thankyou.webp" alt="Thank-you screen after sending the form" width="420" height="879" loading="lazy"></figure>
+          </div>
+          <p class="cap" data-i18n="w1.cap">Real screenshots from the test run, on mobile (personal email blurred).</p>
+        </div>
+      </article>
+
+      <div class="work-grid">
+        <article class="wcard reveal">
+          <div class="wcard__vis wv-voice" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="chips"><span class="chip chip--oss" data-i18n="lbl.oss">Open source</span><span class="chip">Python</span><span class="chip">Voice AI</span></div>
+          <h3 data-i18n="w2.t">Voice agent: qualify &amp; book</h3>
+          <p data-i18n="w2.d">Answers the call, scores the caller hot, warm or cold, and books hot leads straight into the calendar.</p>
+          <a class="more" href="https://github.com/Emmanuel-tech-hub/ai-voice-agent-lead-booking" target="_blank" rel="noopener"><span data-i18n="lbl.gh">View on GitHub</span> <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="wcard reveal">
+          <div class="wcard__vis wv-lead" aria-hidden="true"><span>Form</span><span>AI score</span><span>Reply</span><span>Day 2</span></div>
+          <div class="chips"><span class="chip chip--oss" data-i18n="lbl.oss">Open source</span><span class="chip">n8n</span><span class="chip">OpenAI</span></div>
+          <h3 data-i18n="w3.t">Lead capture &amp; AI follow-up</h3>
+          <p data-i18n="w3.d">An importable n8n workflow that validates, stores and AI-scores every lead, replies instantly and follows up the next day.</p>
+          <a class="more" href="https://github.com/Emmanuel-tech-hub/AI-Lead-Capture-Qualification-System" target="_blank" rel="noopener"><span data-i18n="lbl.gh">View on GitHub</span> <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="wcard reveal">
+          <div class="wcard__vis wv-geo" aria-hidden="true"><span>ChatGPT</span><span>Perplexity</span><span>Gemini</span><span>Google AI</span></div>
+          <div class="chips"><span class="chip chip--oss" data-i18n="lbl.oss">Open source</span><span class="chip">GEO</span><span class="chip">Schema</span></div>
+          <h3 data-i18n="w4.t">AI search audit template</h3>
+          <p data-i18n="w4.d">The audit I use to check whether AI assistants can find and recommend a business, with a script that checks 11 AI crawlers.</p>
+          <a class="more" href="https://github.com/Emmanuel-tech-hub/geo-ai-search-audit-template" target="_blank" rel="noopener"><span data-i18n="lbl.gh">View on GitHub</span> <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="wcard reveal">
+          <div class="wcard__vis wv-spark" aria-hidden="true"><span>Draft</span><span>Approve</span><span>Publish</span><span>Reply to DMs</span></div>
+          <div class="chips"><span class="chip chip--own" data-i18n="lbl.own">My product</span><span class="chip">Social media</span></div>
+          <h3 data-i18n="w5.t">SPARK, AI social media employee</h3>
+          <p data-i18n="w5.d">Drafts posts, watches comments and answers DMs to help turn conversations into leads. You approve before anything goes out.</p>
+        </article>
+        <article class="wcard reveal">
+          <div class="wcard__vis wv-jarvis" aria-hidden="true"><span>Notes</span><span>Gmail</span><span>Calendar</span><span>Sheets</span><span>Calls</span></div>
+          <div class="chips"><span class="chip chip--own" data-i18n="lbl.own">My product</span><span class="chip">Voice</span></div>
+          <h3 data-i18n="w6.t">Jarvis, AI voice assistant</h3>
+          <p data-i18n="w6.d">A voice-driven second brain that answers from your notes and handles Gmail, Calendar, Sheets, Telegram and reminder calls, on your own computer.</p>
+        </article>
+        <article class="wcard wcard--cta reveal">
+          <svg class="wcard__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#nx"/></svg>
+          <h3 data-i18n="w7.t">Your system could be next.</h3>
+          <p data-i18n="w7.d">Have a process that eats your team's time, or leads that go cold? Tell me about it and I'll suggest where automation would help most.</p>
+          <a class="btn btn--sm" href="#contact"><span data-i18n="cta.project">Let's discuss your project</span> <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process" id="process">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker" data-i18n="process.k">How it works</p>
+        <h2 data-i18n="process.title">From first call to a system that runs itself.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal"><span class="step__n">1</span><h3 data-i18n="st1.t">Understand</h3><p data-i18n="st1.d">We talk about your business, your customers and where enquiries get stuck today.</p></li>
+        <li class="step reveal"><span class="step__n">2</span><h3 data-i18n="st2.t">Find the opportunities</h3><p data-i18n="st2.d">I map every path a lead takes and show you what can be automated first for the biggest gain.</p></li>
+        <li class="step reveal"><span class="step__n">3</span><h3 data-i18n="st3.t">Design &amp; build</h3><p data-i18n="st3.d">I build with the tools you already use where possible, and keep you updated as it takes shape.</p></li>
+        <li class="step reveal"><span class="step__n">4</span><h3 data-i18n="st4.t">Test &amp; refine</h3><p data-i18n="st4.d">Everything is tested with sample leads before going live, then adjusted with your team.</p></li>
+        <li class="step reveal"><span class="step__n">5</span><h3 data-i18n="st5.t">Support &amp; grow</h3><p data-i18n="st5.d">You get a walkthrough and a short guide, and I help improve the system as your business grows.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="section tools" id="tools">
+    <div class="wrap">
+      <div class="head head--split">
+        <div>
+          <p class="kicker" data-i18n="tools.k">Tools &amp; technologies</p>
+          <h2 data-i18n="tools.title">The tools I build with.</h2>
+        </div>
+        <p class="head__aside" data-i18n="tools.aside">I choose tools for the job and your budget, and work with what your team already uses whenever possible.</p>
+      </div>
+      <div class="tool-groups">
+        <div class="tg reveal"><h3 data-i18n="tg.1">Automation</h3><ul><li><i style="--c:#EA4B71"></i>n8n</li><li><i style="--c:#8B5CF6"></i>Make</li><li><i style="--c:#FF4A00"></i>Zapier</li><li><i style="--c:#1FE5C6"></i><span data-i18n="tg.api">APIs &amp; webhooks</span></li></ul></div>
+        <div class="tg reveal"><h3 data-i18n="tg.2">AI</h3><ul><li><i style="--c:#10A37F"></i>OpenAI</li><li><i style="--c:#D97757"></i>Claude</li></ul></div>
+        <div class="tg reveal"><h3 data-i18n="tg.3">Voice &amp; messaging</h3><ul><li><i style="--c:#3B82F6"></i>Retell AI</li><li><i style="--c:#EAF4F4"></i>ElevenLabs</li><li><i style="--c:#F22F46"></i>Twilio</li><li><i style="--c:#25D366"></i>WhatsApp</li></ul></div>
+        <div class="tg reveal"><h3 data-i18n="tg.4">Data &amp; CRM</h3><ul><li><i style="--c:#34A853"></i>Google Sheets</li><li><i style="--c:#18BFFF"></i>Airtable</li><li><i style="--c:#FF7A59"></i>HubSpot</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap about__in">
+      <div class="about__copy">
+        <p class="kicker" data-i18n="about.k">About</p>
+        <h2 data-i18n="about.title">Hi, I'm Emmanuel, the founder of NEXORA.</h2>
+        <p data-i18n="about.p1">I started in digital marketing and Facebook advertising, helping businesses bring in enquiries. That work taught me something simple: getting leads is only half the job. What happens in the first few minutes after someone gets in touch often decides whether they become a customer.</p>
+        <p data-i18n="about.p2">So I moved into AI and automation, building the systems that catch every lead, reply instantly and keep the follow-up going. I like practical systems that just work: the enquiry comes in, the right person hears about it, and nobody has to chase it by hand.</p>
+        <p data-i18n="about.p3">I'm based in Abidjan, Côte d'Ivoire, and work remotely with businesses anywhere, in English and French. I'm also the Community Growth &amp; Engagement Lead at AI Workshop, where I help members put AI automation to work in their own businesses.</p>
+        <div class="about__links">
+          <a class="btn btn--ghost btn--sm" href="https://www.linkedin.com/in/emmanuel-nyong-24399638b" target="_blank" rel="noopener"><svg class="ic"><use href="#i-linkedin"/></svg> LinkedIn</a>
+          <a class="btn btn--ghost btn--sm" href="https://github.com/Emmanuel-tech-hub" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg> GitHub</a>
+        </div>
+      </div>
+      <aside class="cert reveal">
+        <a href="assets/certificate-retell-voice-ai.jpg" target="_blank" rel="noopener" class="cert__img"><img src="assets/certificate-retell-voice-ai.webp" alt="Voice AI Certification from AI Workshop and Retell AI, awarded to Emmanuel Nyong Emenyi" width="900" height="636" loading="lazy"></a>
+        <div class="cert__body">
+          <span class="chip chip--oss" data-i18n="cert.k">Certification</span>
+          <h3 data-i18n="cert.t">Voice AI Certification</h3>
+          <p data-i18n="cert.d">AI Workshop × Retell AI · Issued July 13, 2026 · ID RAI-AIW-250602-01</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap faq__in">
+      <div class="head">
+        <p class="kicker">FAQ</p>
+        <h2 data-i18n="faq.title">Questions business owners ask.</h2>
+      </div>
+      <div class="faq__list">
+        <details class="reveal"><summary data-i18n="fq1.q">Do I need to be technical?</summary><p data-i18n="fq1.a">No. I explain everything in plain language, handle the setup, and give you a short guide showing how to use the system day to day.</p></details>
+        <details class="reveal"><summary data-i18n="fq2.q">Will it work with the tools I already use?</summary><p data-i18n="fq2.a">Usually, yes. Most systems connect to tools like Gmail, Google Sheets, WhatsApp, HubSpot or your website form. If a tool has an API or webhook, it can almost always be connected.</p></details>
+        <details class="reveal"><summary data-i18n="fq3.q">How long does a project take?</summary><p data-i18n="fq3.a">A focused system, such as lead capture with instant replies, often takes one to two weeks. Larger projects are split into stages so you see results early. You get a clear timeline before anything starts.</p></details>
+        <details class="reveal"><summary data-i18n="fq4.q">Will AI reply to my customers without my control?</summary><p data-i18n="fq4.a">Only in the way you approve. Assistants answer from your own information, follow rules you agree on, and hand over to a person whenever a question needs one.</p></details>
+        <details class="reveal"><summary data-i18n="fq5.q">What happens if something breaks?</summary><p data-i18n="fq5.a">Systems are built with error alerts and logs, so problems are spotted and reported instead of silently losing leads. I stay available to fix and improve things after launch.</p></details>
+        <details class="reveal"><summary data-i18n="fq6.q">Do you work in French?</summary><p data-i18n="fq6.a">Yes. I work in English and French, and can build assistants and messages in both languages.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="wrap contact__in">
+      <div class="contact__copy">
+        <p class="kicker" data-i18n="contact.k">Contact</p>
+        <h2 data-i18n="contact.title">Let's turn more of your enquiries into customers.</h2>
+        <p data-i18n="contact.lead">Tell me a little about your business and what you'd like to improve. I'll reply with honest ideas on what can be automated, and where to start.</p>
+        <ul class="contact__opts">
+          <li><svg class="ic"><use href="#i-linkedin"/></svg><a href="https://www.linkedin.com/in/emmanuel-nyong-24399638b" target="_blank" rel="noopener">LinkedIn · Emmanuel Nyong</a></li>
+          <li><svg class="ic"><use href="#i-github"/></svg><a href="https://github.com/Emmanuel-tech-hub" target="_blank" rel="noopener">GitHub · Emmanuel-tech-hub</a></li>
+        </ul>
+        <p class="contact__fr" data-i18n="contact.fr">Je réponds aussi en français.</p>
+      </div>
+
+      <form class="form" id="contact-form" novalidate>
+        <div class="form__row">
+          <label><span data-i18n="f.name">Your name</span><input name="name" autocomplete="name" required></label>
+          <label><span data-i18n="f.email">Email</span><input name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <label><span data-i18n="f.biz">Business name</span><input name="business" autocomplete="organization"></label>
+        <label><span data-i18n="f.service">Service you need</span>
+          <select name="service" required>
+            <option value="" data-i18n="f.choose">Choose one</option>
+            <option data-i18n="sv1.t">Lead capture &amp; qualification</option>
+            <option data-i18n="sv2.t">Automated lead follow-up</option>
+            <option data-i18n="sv3.t">WhatsApp customer support agents</option>
+            <option data-i18n="sv4.t">AI chat assistants</option>
+            <option data-i18n="sv5.t">AI voice agents</option>
+            <option data-i18n="sv6.t">Business workflow automation</option>
+            <option data-i18n="sv7.t">CRM &amp; business process automation</option>
+            <option data-i18n="sv8.t">Website &amp; API integrations</option>
+            <option data-i18n="f.unsure">Not sure yet</option>
+          </select>
+        </label>
+        <label><span data-i18n="f.msg">Tell me about your project</span><textarea name="message" rows="5" required></textarea></label>
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn--block" type="submit" id="form-submit"><span id="form-submit-label">Send message</span> <svg class="ic"><use href="#i-arrow"/></svg></button>
+        <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <a class="logo" href="#top"><svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#nx"/></svg><span class="logo__text"><b>NEXORA</b></span></a>
+      <p class="foot__tag">Smarter Systems. Better Business.</p>
+      <p class="foot__desc" data-i18n="foot.desc">NEXORA helps businesses capture leads, automate operations and deliver better customer experiences through AI-powered solutions.</p>
+    </div>
+    <nav class="foot__nav" aria-label="Footer">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#work" data-i18n="nav.work">Our work</a>
+      <a href="#process" data-i18n="nav.process">How it works</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="foot__social">
+      <a href="https://www.linkedin.com/in/emmanuel-nyong-24399638b" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg></a>
+      <a href="https://github.com/Emmanuel-tech-hub" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap foot__base"><span>© 2026 NEXORA · Emmanuel Nyong</span><span data-i18n="foot.loc">Abidjan · Remote worldwide · English &amp; French</span></div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
