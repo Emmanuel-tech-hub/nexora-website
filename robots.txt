@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://nexora-ai.onrender.com/sitemap.xml
+Sitemap: https://nexora-ai-x65d.onrender.com/sitemap.xml
