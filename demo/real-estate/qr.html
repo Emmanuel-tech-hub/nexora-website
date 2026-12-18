@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR code · Real estate enquiry demo · NEXORA</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#050F15">
+  <link rel="icon" href="../../brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="demo.css">
+  <style>
+    .qr-page { padding: 36px 0 60px; display: grid; gap: 26px; }
+    .qr-tools { background: var(--card); border: 1px solid var(--line-2); border-radius: 20px; padding: 22px; display: grid; gap: 14px; }
+    .qr-tools h1 { font-size: 26px; }
+    .qr-tools p { color: var(--soft); font-size: 15px; }
+    .qr-tools label { font: 600 13px/1.2 var(--head); color: var(--soft); display: grid; gap: 8px; }
+    .qr-tools input { width: 100%; padding: 13px 14px; border-radius: 11px; border: 1px solid var(--line-2); background: rgba(0,0,0,.28); color: var(--text); font: 500 15px/1.4 var(--body); }
+    .qr-tools input:focus { outline: none; border-color: var(--turq); }
+    .qr-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .qr-warn { padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(243,179,76,.5); background: rgba(243,179,76,.08); color: #F6CD86; font-size: 14px; }
+    .qr-warn[hidden] { display: none; }
+    /* the printable card: light background so the code scans reliably on paper */
+    .qr-sheet { background: #fff; color: #050F15; border-radius: 22px; padding: 36px 28px 30px; text-align: center; max-width: 520px; margin: 0 auto; width: 100%; box-shadow: 0 30px 80px -30px rgba(0,0,0,.8); }
+    .qr-brand { display: inline-flex; align-items: center; gap: 12px; }
+    .qr-brand svg { width: 44px; height: 44px; }
+    .qr-brand b { font: 700 24px/1 var(--head); letter-spacing: .16em; color: #050F15; }
+    .qr-sheet h2 { margin-top: 22px; font: 800 30px/1.1 var(--head); letter-spacing: -.025em; color: #050F15; }
+    .qr-sheet h2 span { color: #0B8A86; }
+    .qr-frame { position: relative; width: min(100%, 330px); margin: 22px auto 0; padding: 14px; border-radius: 18px; border: 2px solid #050F15; }
+    .qr-frame::before, .qr-frame::after { content: ""; position: absolute; width: 34px; height: 34px; border: 5px solid #1FE5C6; }
+    .qr-frame::before { top: -9px; left: -9px; border-right: 0; border-bottom: 0; }
+    .qr-frame::after { bottom: -9px; right: -9px; border-left: 0; border-top: 0; }
+    .qr-frame svg { display: block; width: 100%; height: auto; }
+    .qr-cta { margin-top: 20px; font: 700 18px/1.3 var(--head); color: #050F15; }
+    .qr-url { margin-top: 6px; font: 500 13px/1.4 var(--body); color: #4A5E65; word-break: break-all; }
+    .qr-foot { margin-top: 18px; padding-top: 14px; border-top: 1px solid #DCE6E8; font: 600 11px/1.4 var(--head); letter-spacing: .14em; text-transform: uppercase; color: #4A5E65; }
+    @media print {
+      @page { size: A4 portrait; margin: 14mm; }
+      body.re { background: #fff !important; }
+      .re-top, .qr-tools, .re-foot, .skip { display: none !important; }
+      .qr-page { padding: 0; }
+      .qr-sheet { box-shadow: none; border: 1.5px solid #DCE6E8; max-width: 150mm; padding: 14mm 10mm 10mm; }
+      .qr-frame { width: 90mm; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body class="re">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="nx" viewBox="0 0 64 64">
+      <path d="M4 20V4h16" fill="none" stroke="#1FE5C6" stroke-width="5" stroke-linecap="square"/>
+      <path d="M60 44v16H44" fill="none" stroke="#1FE5C6" stroke-width="5" stroke-linecap="square"/>
+      <rect x="14" y="14" width="10" height="36" fill="#EAF4F4"/>
+      <polygon points="14,14 24,14 50,50 40,50" fill="#1FE5C6"/>
+      <rect x="40" y="14" width="10" height="36" fill="#0E9C9A"/>
+    </symbol>
+    <!-- dark version of the mark for the white print card -->
+    <symbol id="nx-dark" viewBox="0 0 64 64">
+      <path d="M4 20V4h16" fill="none" stroke="#0BA894" stroke-width="5" stroke-linecap="square"/>
+      <path d="M60 44v16H44" fill="none" stroke="#0BA894" stroke-width="5" stroke-linecap="square"/>
+      <rect x="14" y="14" width="10" height="36" fill="#06121A"/>
+      <polygon points="14,14 24,14 50,50 40,50" fill="#0BA894"/>
+      <rect x="40" y="14" width="10" height="36" fill="#0B6F70"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="re-top">
+  <div class="re-wrap re-top__in">
+    <a class="logo" href="./" aria-label="Open the enquiry form">
+      <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#nx"/></svg>
+      <span class="logo__text"><b>NEXORA</b><small>QR code for the live demo</small></span>
+    </a>
+    <a class="btn btn--sm btn--ghost" href="./">Open form</a>
+  </div>
+</header>
+
+<main class="re-wrap qr-page">
+  <section class="qr-tools" aria-labelledby="qr-h">
+    <h1 id="qr-h">Print the demo QR code</h1>
+    <p>Phones that scan this code open the enquiry form at the address below. It comes from <code>RE_PUBLIC_FORM_URL</code> in the configuration.</p>
+    <label for="qr-url-input">Form address in the QR code
+      <input id="qr-url-input" type="url" spellcheck="false">
+    </label>
+    <p class="qr-warn" id="qr-warn" hidden></p>
+    <div class="qr-actions">
+      <button class="btn btn--sm" type="button" id="dl-png">Download PNG</button>
+      <button class="btn btn--sm btn--ghost" type="button" id="dl-svg">Download SVG</button>
+      <button class="btn btn--sm btn--ghost" type="button" id="print">Print</button>
+    </div>
+  </section>
+
+  <article class="qr-sheet" id="qr-sheet" aria-label="Printable QR card">
+    <div class="qr-brand"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#nx-dark"/></svg><b>NEXORA</b></div>
+    <h2>Find Your Next <span>Property</span></h2>
+    <div class="qr-frame" id="qr-holder" role="img" aria-label="QR code that opens the property enquiry form"></div>
+    <p class="qr-cta">Scan to submit a property enquiry.</p>
+    <p class="qr-url" id="qr-url-text"></p>
+    <p class="qr-foot">Smarter Systems. Better Business.</p>
+  </article>
+</main>
+
+<footer class="re-foot re-wrap"><p>Live demo built by <a href="../../">NEXORA</a></p></footer>
+
+<script src="config.js"></script>
+<script src="vendor/nx-qr.js"></script>
+<script>
+(function () {
+  var CFG = window.RE_DEMO_CONFIG || {};
+  var input = document.getElementById('qr-url-input');
+  var holder = document.getElementById('qr-holder');
+  var warn = document.getElementById('qr-warn');
+  var QUIET = 4; // modules of white border required by the QR standard
+  var current = { svg: '', n: 0, m: null };
+
+  function buildSvg(url) {
+    var m = NxQR.matrix(url, 'Q'); // Q = 25% error correction: survives creases and smudges on paper
+    var n = m.length, size = n + QUIET * 2, d = '';
+    for (var r = 0; r < n; r++) for (var c = 0; c < n; c++) if (m[r][c]) d += 'M' + (c + QUIET) + ' ' + (r + QUIET) + 'h1v1h-1z';
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + size + ' ' + size + '" shape-rendering="crispEdges">' +
+      '<rect width="' + size + '" height="' + size + '" fill="#ffffff"/><path fill="#050F15" d="' + d + '"/></svg>';
+    return { svg: svg, n: size, m: m };
+  }
+
+  function render() {
+    var url = input.value.trim();
+    var msg = '';
+    if (!url) msg = 'Add the public form address first.';
+    else if (/localhost|127\.0\.0\.1/.test(url)) msg = 'This is a local address. Phones cannot open it. Use the public address after deployment.';
+    else if (!/^https:\/\//.test(url)) msg = 'Use an https:// address so phones open it without warnings.';
+    warn.textContent = msg; warn.hidden = !msg;
+    if (!url) { holder.innerHTML = ''; return; }
+    current = buildSvg(url);
+    holder.innerHTML = current.svg;
+    document.getElementById('qr-url-text').textContent = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
+  }
+
+  function download(name, href) {
+    var a = document.createElement('a'); a.href = href; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  }
+  document.getElementById('dl-svg').addEventListener('click', function () {
+    download('nexora-real-estate-qr.svg', URL.createObjectURL(new Blob([current.svg], { type: 'image/svg+xml' })));
+  });
+  document.getElementById('dl-png').addEventListener('click', function () {
+    var scale = Math.max(8, Math.ceil(1200 / current.n)), px = current.n * scale; // about 1200 px: sharp at 10 cm / 300 dpi
+    var cv = document.createElement('canvas'); cv.width = cv.height = px;
+    var ctx = cv.getContext('2d'); ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, px, px); ctx.fillStyle = '#050F15';
+    current.m.forEach(function (row, r) { row.forEach(function (on, c) { if (on) ctx.fillRect((c + QUIET) * scale, (r + QUIET) * scale, scale, scale); }); });
+    download('nexora-real-estate-qr.png', cv.toDataURL('image/png'));
+  });
+  document.getElementById('print').addEventListener('click', function () { window.print(); });
+
+  input.value = CFG.publicFormUrl || '';
+  input.addEventListener('input', render);
+  render();
+})();
+</script>
+</body>
+</html>
