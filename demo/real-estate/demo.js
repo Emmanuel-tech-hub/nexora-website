@@ -161,6 +161,7 @@
 
   function step(kind, title, detail) {
     var icon = kind === 'ok' ? 'i-check' : kind === 'no' ? 'i-x' : 'i-minus';
+    if (kind === 'skip') kind = 'na'; // '.skip' is the site's skip-link class
     return '<li class="' + kind + '"><span class="dot"><svg class="ic"><use href="#' + icon + '"/></svg></span><span><b>' + title + '</b>' + (detail ? '<small>' + detail + '</small>' : '') + '</span></li>';
   }
 
