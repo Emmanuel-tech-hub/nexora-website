@@ -189,7 +189,7 @@
     html += s.sales_alert === 'sent' ? step('ok', 'Sales team notified', esc(r.classification) + ' lead alert sent with the recommended next action.')
       : s.sales_alert === 'failed' ? step('no', 'Sales alert could not be sent', 'The lead is saved; the administrator was alerted.')
       : step('skip', 'Sales team already notified', 'Duplicate enquiries do not trigger a second alert.');
-    document.getElementById('steps').innerHTML = html;
+    var stepsEl = document.getElementById('steps'); if (stepsEl) stepsEl.innerHTML = html;
     Array.prototype.forEach.call(document.querySelectorAll('#steps li'), function (li, i) { li.style.animationDelay = (0.15 + i * 0.22) + 's'; });
     show('done');
     done.focus({ preventScroll: true });
