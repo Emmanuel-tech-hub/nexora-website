@@ -4,5 +4,7 @@ window.RE_DEMO_CONFIG = {
   "localWebhookUrl": "http://localhost:5678/webhook/property-enquiry",
   "publicFormUrl": "https://nexora-ai-x65d.onrender.com/demo/real-estate/",
   "currency": "FCFA",
-  "formMode": "live"
+  "formMode": "live",
+  "apiBase": "https://desktop-g12an9i.tail7652cd.ts.net:8443/webhook",
+  "localApiBase": "http://localhost:5678/webhook"
 };

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Stop follow-up emails · NEXORA</title>
+  <meta name="description" content="Stop automatic follow-up emails about your property enquiry.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#050F15">
+  <link rel="icon" href="../../../brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../brand/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../css/style.css">
+  <link rel="stylesheet" href="../demo.css">
+</head>
+<body class="re re-book re-unsub">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="nx" viewBox="0 0 64 64">
+      <path d="M4 20V4h16" fill="none" stroke="#1FE5C6" stroke-width="5" stroke-linecap="square"/>
+      <path d="M60 44v16H44" fill="none" stroke="#1FE5C6" stroke-width="5" stroke-linecap="square"/>
+      <rect x="14" y="14" width="10" height="36" fill="#EAF4F4"/>
+      <polygon points="14,14 24,14 50,50 40,50" fill="#1FE5C6"/>
+      <rect x="40" y="14" width="10" height="36" fill="#0E9C9A"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 8v5M12 16.5v.5"/><circle cx="12" cy="12" r="9"/></symbol>
+  </defs>
+</svg>
+
+<header class="re-top">
+  <div class="re-wrap re-top__in">
+    <a class="logo" href="../../../" aria-label="NEXORA home">
+      <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#nx"/></svg>
+      <span class="logo__text"><b>NEXORA</b><small>AI · Automation · Business systems</small></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="re-hero re-wrap" aria-labelledby="un-title">
+    <p class="re-eyebrow">Email preferences</p>
+    <h1 id="un-title">Stop follow-up emails</h1>
+    <p class="re-lead">We send a few automatic follow-up emails after a property enquiry. You can stop them here.</p>
+  </section>
+
+  <section class="re-card-wrap re-wrap" aria-live="polite">
+    <div class="re-state" id="st-ask">
+      <h2>Stop automatic follow-ups?</h2>
+      <p>You will not receive any more automatic follow-up emails about this enquiry. If you contact us yourself, we will still reply.</p>
+      <div class="re-actions">
+        <div class="re-alert" id="un-alert" role="alert" hidden></div>
+        <button class="btn btn--block re-btn" type="button" id="un-btn">
+          <span class="re-btn__label">Stop follow-up emails</span>
+          <span class="re-spin" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="re-state re-success" id="st-done" hidden tabindex="-1">
+      <div class="re-tick" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></div>
+      <h2 id="done-title">You are unsubscribed</h2>
+      <p class="re-lead" id="done-lead">You will not receive any more automatic follow-up emails from us about this enquiry.</p>
+    </div>
+
+    <div class="re-state" id="st-error" hidden tabindex="-1">
+      <div class="re-icon-warn" aria-hidden="true"><svg class="ic"><use href="#i-alert"/></svg></div>
+      <h2 id="err-title">This link is not valid</h2>
+      <p id="err-msg"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="re-foot re-wrap">
+  <p>Powered by <a href="../../../">NEXORA</a> · Smarter Systems. Better Business.</p>
+</footer>
+
+<script src="../config.js"></script>
+<script src="unsubscribe.js"></script>
+</body>
+</html>

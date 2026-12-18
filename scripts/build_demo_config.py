@@ -13,6 +13,9 @@ KEYS = {  # env name -> (config key, default)
     "RE_PUBLIC_FORM_URL": ("publicFormUrl", ""),
     "RE_CURRENCY": ("currency", "FCFA"),
     "RE_FORM_MODE": ("formMode", "live"),
+    # Base of the n8n webhooks used by the booking and unsubscribe pages (no trailing slash)
+    "RE_API_BASE": ("apiBase", ""),
+    "RE_LOCAL_API_BASE": ("localApiBase", "http://localhost:5678/webhook"),
 }
 
 def load_env_file(path):
@@ -31,7 +34,7 @@ for env, (key, default) in KEYS.items():
     cfg[key] = os.environ.get(env) or file_vals.get(env) or default
 if cfg["formMode"] not in ("live", "test"):
     raise SystemExit("RE_FORM_MODE must be live or test")
-for k in ("webhookUrl", "publicFormUrl"):
+for k in ("webhookUrl", "publicFormUrl", "apiBase"):
     if cfg[k] and not cfg[k].startswith("https://"):
         print(f"warning: {k} is not HTTPS; phones and the live site need HTTPS: {cfg[k]}")
 

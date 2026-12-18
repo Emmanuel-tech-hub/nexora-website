@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Book a call with our team · NEXORA</title>
+  <meta name="description" content="Choose a time for a 30-minute call with our property team.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#050F15">
+  <link rel="icon" href="../../../brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../brand/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../css/style.css">
+  <link rel="stylesheet" href="../demo.css">
+</head>
+<body class="re re-book">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="nx" viewBox="0 0 64 64">
+      <path d="M4 20V4h16" fill="none" stroke="#1FE5C6" stroke-width="5" stroke-linecap="square"/>
+      <path d="M60 44v16H44" fill="none" stroke="#1FE5C6" stroke-width="5" stroke-linecap="square"/>
+      <rect x="14" y="14" width="10" height="36" fill="#EAF4F4"/>
+      <polygon points="14,14 24,14 50,50 40,50" fill="#1FE5C6"/>
+      <rect x="40" y="14" width="10" height="36" fill="#0E9C9A"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 8v5M12 16.5v.5"/><circle cx="12" cy="12" r="9"/></symbol>
+  </defs>
+</svg>
+
+<header class="re-top">
+  <div class="re-wrap re-top__in">
+    <a class="logo" href="../../../" aria-label="NEXORA home">
+      <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#nx"/></svg>
+      <span class="logo__text"><b>NEXORA</b><small>AI · Automation · Business systems</small></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="re-hero re-wrap" aria-labelledby="bk-title">
+    <p class="re-eyebrow">Property enquiry</p>
+    <h1 id="bk-title">Book a call with our team</h1>
+    <p class="re-lead" id="bk-lead">Choose a time that suits you for a 30-minute call. We will talk through your search and answer your questions.</p>
+    <p class="re-tz" id="bk-tz" hidden><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span></span></p>
+  </section>
+
+  <section class="re-card-wrap re-wrap" aria-live="polite">
+
+    <!-- loading -->
+    <div class="re-state" id="st-loading">
+      <div class="re-pulse" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#nx"/></svg></div>
+      <h2>Checking available times…</h2>
+      <p>We are looking at our team's calendar. This takes a few seconds.</p>
+    </div>
+
+    <!-- pick a time + details -->
+    <form class="re-form" id="bk-form" novalidate hidden>
+      <div id="bk-soon"></div>
+
+      <h2 class="re-sub" id="days-label">Choose a day</h2>
+      <p class="re-hint">Monday to Saturday. Only times when a consultant is free are shown.</p>
+      <div class="re-days" id="bk-days" role="group" aria-labelledby="days-label"></div>
+      <h2 class="re-sub" id="times-label" style="margin-top:14px">Choose a time</h2>
+      <p class="re-hint" id="times-hint"></p>
+      <div class="re-times" id="bk-times" role="group" aria-labelledby="times-label"></div>
+
+      <div class="re-details" id="bk-details" hidden>
+        <div class="re-picked" id="bk-picked"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span></span></div>
+
+        <fieldset class="re-sec">
+          <legend><span class="re-num">✓</span>Confirm your details</legend>
+          <div class="re-field">
+            <label for="name">Full name <span class="req">*</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" maxlength="120" required aria-describedby="name-err">
+            <p class="re-err" id="name-err"></p>
+          </div>
+          <div class="re-row">
+            <div class="re-field">
+              <label for="email">Email <span class="req">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" maxlength="160" required aria-describedby="email-err">
+              <p class="re-err" id="email-err"></p>
+            </div>
+            <div class="re-field">
+              <label for="phone">Phone <span class="req">*</span></label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40" required aria-describedby="phone-err">
+              <p class="re-hint">We will call you on this number.</p>
+              <p class="re-err" id="phone-err"></p>
+            </div>
+          </div>
+          <div class="re-trap" aria-hidden="true"><label>Website <input type="text" name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
+        </fieldset>
+
+        <div class="re-submit">
+          <div class="re-alert" id="bk-alert" role="alert" hidden></div>
+          <button class="btn btn--block re-btn" type="submit" id="bk-submit">
+            <span class="re-btn__label">Confirm my call</span>
+            <span class="re-spin" aria-hidden="true"></span>
+            <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+          <p class="re-secure"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>Your details are used only to arrange this call.</p>
+        </div>
+      </div>
+    </form>
+
+    <!-- booked (now or earlier) -->
+    <div class="re-state re-success" id="st-done" hidden tabindex="-1">
+      <div class="re-tick" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></div>
+      <h2 id="done-title">Your call is booked</h2>
+      <p class="re-lead" id="done-lead"></p>
+      <dl class="re-facts" id="done-facts"></dl>
+      <p class="re-note" id="done-note" hidden></p>
+    </div>
+
+    <!-- problem -->
+    <div class="re-state" id="st-error" hidden tabindex="-1">
+      <div class="re-icon-warn" aria-hidden="true"><svg class="ic"><use href="#i-alert"/></svg></div>
+      <h2 id="err-title">Online booking is not available</h2>
+      <p id="err-msg"></p>
+      <div class="re-actions"><button class="btn btn--block btn--ghost" type="button" id="err-retry" hidden>Try again</button></div>
+    </div>
+  </section>
+</main>
+
+<footer class="re-foot re-wrap">
+  <p>Powered by <a href="../../../">NEXORA</a> · Smarter Systems. Better Business.</p>
+</footer>
+
+<script src="../config.js"></script>
+<script src="book.js"></script>
+</body>
+</html>
